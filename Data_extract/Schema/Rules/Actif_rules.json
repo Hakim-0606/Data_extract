@@ -1,0 +1,152 @@
+{
+    "relations": [
+        {
+            "name": "IMMOBILISATIONS EN NON VALEUR (A)",
+            "components": [
+                "Frais Préliminaires",
+                "Charges à repartir sur plusieurs exercices",
+                "Primes de remboursement des obligations"
+            ],
+            "total": "IMMOBILISATIONS EN NON VALEUR (A)",
+            "formula":"Frais Préliminaires + Charges à repartir sur plusieurs exercices + Primes de remboursement des obligations"
+        },
+        {
+            "name": "IMMOBILISATIONS INCORPORELLES (B)",
+            "components": [
+                "Immobilisations en recherche et développe- ment",
+                "Brevets marques, droits, et valeurs similaires",
+                "Fonds commercial",
+                "Autres immobilisations incorporelles"
+            ],
+            "total": "IMMOBILISATIONS INCORPORELLES (B)",
+            "formula": "Immobilisations en recherche et développe- ment + Brevets  marques, droits, et valeurs similaires + Fonds commercial + Autres immobilisations incorporelles"
+        },
+        {
+            "name": "IMMOBILISATIONS CORPORELLES (C)",
+            "components": [
+                "Terrains",
+                "Constructions",
+                "Installations techniques, materiel et outillage",
+                "Materiel transport",
+                "Mobilier, materiel de bureau et amenagements divers",
+                "Autres immobilisations corporelles",
+                "Immobilisations corporelles en cours"
+            ],
+            "total": "IMMOBILISATIONS CORPORELLES (C)",
+            "formula": "Terrains + Constructions +Installations techniques, materiel et outillage + Matériel transport + Mobilier, materiel de bureau et amenagements divers + Autres immobilisations corporelles + Immobilisations corporelles en cours"
+        },
+        {
+            "name": "IMMOBILISATIONS FINANCIERES (D)",
+            "components": [
+                "Prêts immobilises",
+                "Autres créances financières",
+                "Titres de participation",
+                "Autres titres immobilises"
+            ],
+            "total": "IMMOBILISATIONS FINANCIERES (D)",
+            "formula": "Prêts immobilisés + Autres créances financières + Titres de participation + Autres titres immobilisés"
+        },
+        {
+            "name": "ECARTS DE CONVERSION - ACTIF (E)",
+            "components": [
+                "Diminution des creances immobilisees",
+                "Agmentation des dettes de financement"
+            ],
+            "total": "ECARTS DE CONVERSION - ACTIF (E)",
+            "formula": "Diminution créances immobilisées + Augmentation dettes financement"
+        },
+        {
+            "name": "STOCKS (F)",
+            "components": [
+                "Marchandises",
+                "Mati ere et fournitures consommables",
+                "Produits en cours",
+                "Produits intermediaires et produits residuels",
+                "Produits finis"
+            ],
+            "total": "STOCKS (F)",
+            "formula": "Marchandises + Matières et fournitures consommables + Produits en cours + Produits intermédiaires et produits residuels + Produits finis"
+        },
+        {
+            "name": "CREANCES DE LACTIF CIRCULANT (G)",
+            "components": [
+                "Founisseurs, debiteurs, avances et ac-comptes",
+                "Clients et comptes rattaches",
+                "Personnel",
+                "Etat",
+                "Comptes d associes",
+                "Autres debiteurs",
+                "Comptes de regularisation Actif"
+            ],
+            "total": "CREANCES DE LACTIF CIRCULANT (G)",
+            "formula": "Fournisseurs et débiteurs,avances et ac-comptes + Clients et comptes rattaches + Personnel + État + Comptes associés + Autres débiteurs + Comptes régularisation"
+        },
+        {
+            "name": "TITRES ET VALEURS DE PLACEMENT (H)",
+            "components": [],
+            "total": "TITRES ET VALEURS DE PLACEMENT (H)",
+            "formula": "Valeurs mobilières de placement"
+        },
+        {
+            "name": "ECARTS DE CONVERSION - ACTIF (1)",
+            "components": [
+                "(Elements circulants)"
+            ],
+            "total": "ECARTS DE CONVERSION - ACTIF (1)",
+            "formula": "Écarts sur éléments circulants"
+        },
+        {
+            "name": "TRESORERIE ACTIF",
+            "components": [
+                "Ch leques et valeurs a encaisser",
+                "Banque, T.G. et C.C.P.",
+                "Caisse, Regies d avances et accreditifs"
+            ],
+            "total": "TRESORERIE ACTIF",
+            "formula": "Chèques + Banque + Caisse"
+        },
+        {
+            "name": "TOTAL I (A+B+C+D+E)",
+            "components": [
+                "IMMOBILISATIONS EN NON VALEUR (A)",
+                "IMMOBILISATIONS INCORPORELLES (B)",
+                "IMMOBILISATIONS CORPORELLES (C)",
+                "IMMOBILISATIONS FINANCIERES (D)",
+                "ECARTS DE CONVERSION - ACTIF (E)"
+            ],
+            "total": "TOTAL I (A+B+C+D+E)",
+            "formula": "A + B + C + D + E"
+        },
+        {
+            "name": "TOTAL II (F+G+H+1+)",
+            "components": [
+                "STOCKS (F)",
+                "CREANCES DE LACTIF CIRCULANT (G)",
+                "TITRES ET VALEURS DE PLACEMENT (H)",
+                "ECARTS DE CONVERSION - ACTIF (1)"
+            ],
+            "total": "TOTAL II (F+G+H+1+)",
+            "formula": "F + G + H + 1"
+        },
+        {
+            "name": "TOTAL III",
+            "components": [
+                "TOTAL I (A+B+C+D+E)",
+                "TOTAL II (F+G+H+1+)"
+            ],
+            "total": "TOTAL III",
+            "formula": "I + II"
+        },
+        {
+            "name": "TOTAL GENERAL I+II+III",
+            "components": [
+                "TOTAL I (A+B+C+D+E)",
+                "TOTAL II (F+G+H+1+)",
+                "TOTAL III"
+            ],
+            "total": "TOTAL GENERAL I+II+III",
+            "formula": "I + II + III"
+
+        }
+    ]
+}

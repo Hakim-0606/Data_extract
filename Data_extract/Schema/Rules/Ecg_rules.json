@@ -1,0 +1,139 @@
+{
+    "relations": [
+        {
+            "name": "MARGE BRUTE SUR VENTES EN L'ETAT",
+            "components": [
+                "Ventes de marchandises (en l'état)",
+                "Achats revendus de marchandises"
+            ],
+            "total": "MARGE BRUTE SUR VENTES EN L'ETAT",
+            "formula": "Ventes de marchandises - Achats revendus de marchandises"
+        },
+        {
+            "name": "PRODUCTION DE L'EXERCICE",
+            "components": [
+                "Ventes de biens et services produits",
+                "Variation stocks de produits",
+                "Immobilisations produites par l'Entreprise pour elle-même"
+            ],
+            "total": "PRODUCTION DE L'EXERCICE",
+            "formula": "Ventes de biens et services produits + Variation stocks de produits + Immobilisations produites"
+        },
+        {
+            "name": "CONSOMMATION DE L'EXERCICE",
+            "components": [
+                "Achats consommés de matières et fournitures",
+                "Autres charges externes"
+            ],
+            "total": "CONSOMMATION DE L'EXERCICE",
+            "formula": "Achats consommés de matières et fournitures + Autres charges externes"
+        },
+        {
+            "name": "VALEUR AJOUTEE",
+            "components": [
+                "PRODUCTION DE L'EXERCICE",
+                "CONSOMMATION DE L'EXERCICE"
+            ],
+            "total": "VALEUR AJOUTEE",
+            "formula": "PRODUCTION DE L'EXERCICE - CONSOMMATION DE L'EXERCICE"
+        },
+        {
+            "name": "EXÉDENT BRUT D'EXPLOITATION (EBE)",
+            "components": [
+                "VALEUR AJOUTEE",
+                "Subvention d'exploitation",
+                "Impôts et taxes",
+                "Charges de personnel"
+            ],
+            "total": "EXÉDENT BRUT D'EXPLOITATION (EBE)",
+            "formula": "VALEUR AJOUTEE + Subvention d'exploitation - Impôts et taxes - Charges de personnel"
+        },
+        {
+            "name": "RESULTAT D'EXPLOITATION",
+            "components": [
+                "EXÉDENT BRUT D'EXPLOITATION (EBE)",
+                "Autres produits d'exploitation",
+                "Autres charges d'exploitation",
+                "Reprises d'exploitation : transferts de charges",
+                "Dotations d'exploitation"
+            ],
+            "total": "RESULTAT D'EXPLOITATION",
+            "formula": "EXÉDENT BRUT D'EXPLOITATION (EBE) + Autres produits d'exploitation - Autres charges d'exploitation + Reprises d'exploitation : transferts de charges - Dotations d'exploitation"
+        },
+        {
+            "name": "RESULTAT COURANT",
+            "components": [
+                "RESULTAT D'EXPLOITATION",
+                "RESULTAT FINANCIER"
+            ],
+            "total": "RESULTAT COURANT",
+            "formula": "RESULTAT D'EXPLOITATION + RESULTAT FINANCIER"
+        },
+        {
+            "name": "RESULTAT NET DE L'EXERCICE",
+            "components": [
+                "RESULTAT COURANT",
+                "RESULTAT NON COURANT",
+                "Impôt sur les résultats"
+            ],
+            "total": "RESULTAT NET DE L'EXERCICE",
+            "formula": "RESULTAT COURANT + RESULTAT NON COURANT - Impôt sur les résultats"
+        },
+        {
+            "name": "CAPACITE D'AUTOFINANCEMENT (C.A.F.)",
+            "components": [
+                "Résultat net de l'exercice (Bénéfice)",
+                "Dotations d'exploitations",
+                "Produits des cessions d'immobilisations",
+                "Valeurs nettes d'amort des immobilisations cédées"
+            ],
+            "total": "CAPACITE D'AUTOFINANCEMENT (C.A.F.)",
+            "formula": "Résultat net + Dotations d'exploitation + Produits des cessions - Valeurs nettes d'amort des immo cédées"
+        },
+        {
+            "name": "AUTOFINANCEMENT",
+            "components": [
+                "CAPACITE D'AUTOFINANCEMENT (C.A.F.)",
+                "Distribution de bénéfices"
+            ],
+            "total": "AUTOFINANCEMENT",
+            "formula": "C.A.F. - Distribution de bénéfices"
+        },
+        {
+            "name": "TOTAL PRODUCTION ET CONSOMMATION",
+            "components": [
+                "PRODUCTION DE L'EXERCICE",
+                "CONSOMMATION DE L'EXERCICE"
+            ],
+            "total": "TOTAL PRODUCTION ET CONSOMMATION",
+            "formula": "PRODUCTION DE L'EXERCICE - CONSOMMATION DE L'EXERCICE"
+        },
+        {
+            "name": "TOTAL EXPLOITATION",
+            "components": [
+                "EXÉDENT BRUT D'EXPLOITATION (EBE)",
+                "RESULTAT D'EXPLOITATION"
+            ],
+            "total": "TOTAL EXPLOITATION",
+            "formula": "EBE + RESULTAT D'EXPLOITATION"
+        },
+        {
+            "name": "TOTAL RESULTATS",
+            "components": [
+                "RESULTAT COURANT",
+                "RESULTAT NET DE L'EXERCICE"
+            ],
+            "total": "TOTAL RESULTATS",
+            "formula": "RESULTAT COURANT + RESULTAT NET"
+        },
+        {
+            "name": "TOTAL FLUX FINANCIERS",
+            "components": [
+                "CAPACITE D'AUTOFINANCEMENT (C.A.F.)",
+                "AUTOFINANCEMENT"
+            ],
+            "total": "TOTAL FLUX FINANCIERS",
+            "formula": "C.A.F. + AUTOFINANCEMENT"
+        }
+    ]
+}

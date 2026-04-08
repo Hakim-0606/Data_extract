@@ -1,0 +1,135 @@
+{
+    "relations": [
+        {
+            "name": "TOTAL DES CAPITAUX PROPRES (A)",
+            "components": [
+                "Capital social ou personnel",
+                "Moins : Actionnaires, capital souscrit non appelé",
+                "Prime d'émission, de fusion, d'apport",
+                "Écarts de réévaluation",
+                "Reserve légale",
+                "Autres réserves",
+                "Report à nouveau",
+                "Résultats nets en instance d'affectation",
+                "Resultat net de l'exercice"
+            ],
+            "total": "TOTAL DES CAPITAUX PROPRES (A)",
+            "formula": "Capital social ou personnel  + Primes d'émission, de fusion, d'apport + Écarts réévaluation + Réserves légale + Report à nouveau + Résultats nets en instance d'affectation + Résultat net de l'exercice"
+        },
+        {
+            "name": "CAPITAUX PROPRES ASSIMILES (B)",
+            "components": [
+                "Subventions d'investissement",
+                "Provisions réglementées"
+            ],
+            "total": "CAPITAUX PROPRES ASSIMILES (B)",
+            "formula": "Subventions d'investissement + Provisions réglementées"
+        },
+        {
+            "name": "PROVISIONS DURABLES POUR RISQUES ET CHARGES (D)",
+            "components": [
+                "Provisions pour risques",
+                "Provisions pour charges"
+            ],
+            "total": "PROVISIONS DURABLES POUR RISQUES ET CHARGES (D)",
+            "formula": "Provisions risques  + Provisions charges"
+        },
+        {
+            "name": "ECARTS DE CONVERSION - PASSIF (E)",
+            "components": [
+                "Augmentation des créances immobilisées",
+                "Diminution des dettes de financement"
+            ],
+            "total": "ECARTS DE CONVERSION - PASSI (E)",
+            "formula": "Écarts de conversion actif"
+        },
+        {
+            "name": "DETTES DE FINANCEMENT (C)",
+            "components": [
+                "Emprunts obligataires",
+                "Autres dettes de financement"
+            ],
+            "total": "DETTES DE FINANCEMENT (C)",
+            "formula": "Emprunts obligataires + Autres dettes de financement"
+        },
+        {
+            "name": "DETTES DU PASSIF CIRCULANT (F)",
+            "components": [
+                "Fournisseurs et comptes rattaches",
+                "Clients crediteurs, avances et acomptes",
+                "Personnel",
+                "Organismes sociaux",
+                "Etat",
+                "Comptes d'associes",
+                "Autres creanciers",
+                "Comptes de regularisation-passif"
+            ],
+            "total": "DETTES DU PASSIF CIRCULANT (F)",
+            "formula": "Fournisseurs et comptes rattaches + Clients créditeurs, avances et acomptes + Personnel + Organismes sociaux + État + Comptes associés + Autres créanciers + Comptes régularisation"
+        },
+        {
+            "name": "AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)",
+            "components": [],
+            "total": "AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)",
+            "formula": "AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)"
+        },
+        {
+            "name": "ECARTS DE CONVERSION - PASSIF (Elements circulants) (H)",
+            "components": [
+                "Écarts de conversion - passif (élément circulant)"
+            ],
+            "total": "ECARTS DE CONVERSION - PASSIF (Elements circulants) (H)",
+            "formula": "Écarts conversion passif circulants"
+        },
+        {
+            "name": "TRESORERIE - PASSIF",
+            "components": [
+                "Crédits d escompte",
+                "Credits de tresorerie",
+                "Banques (Soldes Crediteurs)"
+            ],
+            "total": "TRESORERIE - PASSIF",
+            "formula": "Crédits d escompte +Crédits trésorerie + Banques créditrices"
+        },
+        {
+            "name": "TOTAL I (A+B+C+D+E)",
+            "components": [
+                "TOTAL DES CAPITAUX PROPRES (A)",
+                "CAPITAUX PROPRES ASSIMILES (B)",
+                "DETTES DE FINANCEMENT (C)",
+                "PROVISIONS DURABLES POUR RISQUES ET CHARGES (D)",
+                "ECARTS DE CONVERSION - PASSI (E)"
+            ],
+            "total": "TOTAL I (A+B+C+D+E)",
+            "formula": "A + B + C + D + E"
+        },
+        {
+            "name": "TOTAL II (F+G+H)",
+            "components": [
+                "DETTES DU PASSIF CIRCULANT (F)",
+                "AUTRES PROVISIONS POUR RISQUES ET CHARGES (G)",
+                "ECARTS DE CONVERSION - PASSIF (Elements circulants) (H)"
+            ],
+            "total": "TOTAL II (F+G+H)",
+            "formula": "F + G + H"
+        },
+        {
+            "name": "TOTAL III",
+            "components": [
+                "TRESORERIE - PASSIF"
+            ],
+            "total": "TOTAL III",
+            "formula": "TRESORERIE - PASSIF"
+        },
+        {
+            "name": "TOTAL GENERAL I + II + III",
+            "components": [
+                "TOTAL I (A+B+C+D+E)",
+                "TOTAL II (F+G+H)",
+                "TOTAL III"
+            ],
+            "total": "TOTAL GENERAL I + II + III",
+            "formula": "I + II + Trésorerie-passif"
+        }
+    ]
+}

@@ -1,0 +1,218 @@
+{
+    "relations": [
+        {
+            "name": "PRODUITS D'EXPLOITATION",
+            "total": "PRODUITS D'EXPLOITATION",
+            "components": [
+                "Ventes de marchandises (en l'etat)",
+                "Ventes de biens et services produits",
+                "Chiffre d'affaires",
+                "Variation de stocks de produits (+/-)",
+                "Immobilisations produites par l'entreprise pour elle-même",
+                "Subvention d'exploitation", 
+                "Autres produits d'exploitation",
+                "Reprises d'exploitations: transfert de charges"
+            ],
+            "formula": "Ventes marchandises + Ventes de biens et services produits + Variation de stocks de produits (+/-) + Immobilisations produites par l'entreprise pour elle-même + Subventions d'exploitation + Autres produits d'exploitation + Reprises d'exploitations: transfert de charges"
+        },
+        { 
+            "name": "TOTAL I ",
+            "total": "TOTAL I ",
+            "components": ["PRODUITS D'EXPLOITATION"],
+            "formula":"PRODUITS D'EXPLOITATION"
+        },
+        {
+            "name": "CHARGES D'EXPLOITATION",
+            "total": "CHARGES D'EXPLOITATION",
+            "components": [
+                "Achats revendus (2) de marchandises",
+                "Achats consommés (2) de matière et de Fournitures",
+                "Autres charges externes",
+                "Impôts et taxes",
+                "Charges de personnel",
+                "Autres charges d'exploitation",
+                "Dotations d'exploitation"
+            ],
+            "formula": "Achats revendus (2) de marchandises + Achats consommés (2) de matière et de Fournitures + Autres Charges externes + Impôts et taxes + Charges personnel + Autres charges d'exploitation + Dotations d'exploitation"
+        },
+        {
+            "name": "TOTAL II",
+            "total": "TOTAL II",
+            "components": [
+                "CHARGES D'EXPLOITATION"
+            ],
+            "formula":"CHARGES D'EXPLOITATION"
+        },
+        {
+            "name": "RÉSULTAT D'EXPLOITATIONS (I-II)",
+            "components": [
+                "PRODUITS D'EXPLOITATION",
+                "CHARGES D'EXPLOITATION"
+            ],
+            "total": "RÉSULTAT D'EXPLOITATION",
+            "formula": "PRODUITS D'EXPLOITATION - CHARGES D'EXPLOITATION"
+        },
+        {
+            "name": "PRODUITS FINANCIERS",
+            "total": "PRODUITS FINANCIERS",
+            "components": [
+                "Produits des titres de participation et autres titres immobilises",
+                "Gains de change",
+                "Intérêts et autres produits financiers",
+                "Reprise financières transferts de charges"
+            ],
+            "formula": "Produits des titres de participation et autres titres immobilises + Gains de change + Intérêts et autres produits financiers + Reprises financières transferts de charges"
+        },
+        {
+            "name": "TOTAL IV",
+            "total": "TOTAL IV",
+            "components": [
+                "Produits des titres de participation et autres titres immobilises",
+                "Gains de change",
+                "Intérêts et autres produits financiers",
+                "Reprise financières transferts de charges"
+            ]
+        },
+        {
+            "name": "CHARGES FINANCIERES",
+            "total": "CHARGES FINANCIERES",
+            "components": [
+                "Charges d'intérêts",
+                "Pertes de changes",
+                "Autres charges financières",
+                "Dotations financières"
+            ],
+            "formula": "Charges intérêts + Pertes de change + Autres charges financières + Dotations financières"
+        },
+        {
+            "name": "TOTAL V",
+            "total": "TOTAL V",
+            "components": [
+                "CHARGES FINANCIERES"
+            ],
+            "formula":"CHARGES FINANCIERES"
+        },
+        {
+            "name": "RESULTAT FINANCIER (IV-V)",
+            "total": "RESULTAT FINANCIER (IV-V)",
+            "components": [
+                "PRODUITS FINANCIERS",
+                "CHARGES FINANCIÈRES"
+            ],
+            "formula": "PRODUITS FINANCIERS - CHARGES FINANCIÈRES"
+        },
+        {
+            "name": "RESULTAT COURANT (III V)",
+            "total": "RESULTAT COURANT (III V)",
+            "components": [
+                "RÉSULTAT D'EXPLOITATION",
+                "RESULTAT FINANCIER"
+            ],
+            "formula": "RÉSULTAT D'EXPLOITATION + RESULTAT FINANCIER"
+        },
+        {
+            "name": "PRODUITS NON COURANTS",
+            "total": "PRODUITS NON COURANTS",
+            "components": [
+                "Produits des cessions d'immobilisation",
+                "Subvention d'équilibre",
+                "Reprise sur subventions d'investissement",
+                "Autres produits non courants",
+                "Reprises non courantes; transfert de charges"
+            ],
+            "formula": "Produits des cessions d'immobilisation + Subventions équilibre + Reprises sur subventions d'investissement + Autres produits non courants + Reprises non courantes ; transfert de charges"
+        },
+        {
+            "name": "TOTAL VIII",
+            "total": "TOTAL VIII",
+            "components": [
+                "PRODUITS NON COURANTS"
+            ],
+            "formula":"PRODUITS NON COURANTS"
+        },
+        {
+            "name": "CHARGES NON COURANTES",
+            "total": "CHARGES NON COURANTES",
+            "components": [
+                "Valeurs nettes d'amortissements des Immobilisations cédées",
+                "Subventions accordees",
+                "Autres charges non courantes",
+                "Dotations non courantes aux amortissements et aux provisions"
+            ],
+            "formula": "Valeurs nettes d'amortissements des Immobilisations cédées + Subventions accordées + Autres charges non courantes + Dotations non courantes aux amortissements et aux provisions"
+        },
+        {
+            "name": "TOTAL IX",
+            "total": "TOTAL IX",
+            "components": [
+                "CHARGES NON COURANTES"
+            ],
+            "formula":"CHARGES NON COURANTES"
+        },
+        {
+            "name": "RESULTAT NON COURANT (VIII-IX)",
+            "total": "RESULTAT NON COURANT (VIII-IX)",
+            "components": [
+                "PRODUITS NON COURANTS",
+                "CHARGES NON COURANTES"
+
+            ],
+            "formula": "PRODUITS NON COURANTS - CHARGES NON COURANTES"
+        },
+        {
+            "name": "RESULTAT AVANT IMPOTS (VII+/-X)",
+            "total": "RESULTAT AVANT IMPOTS (VII+/-X)",
+            "components": [
+                "RESULTAT COURANT",
+                "RESULTAT NON COURANT"
+            ],
+            "formula": "RESULTAT COURANT + RESULTAT NON COURANT"
+        },
+        {
+            "name": "IMPOTS SUR LES RESULTATS",
+            "total": "IMPOTS SUR LES RESULTATS",
+            "components": [],
+            "formula":"IMPOTS SUR LES RESULTATS"
+        },
+        {
+            "name": "RESULTAT NET (XI-XII)",
+            "total": "RESULTAT NET (XI-XII)",
+            "components": [
+                "RESULTAT AVANT IMPÔTS",
+                "IMPOTS SUR LES RESULTATS"
+            ],
+            "formula": "RESULTAT AVANT IMPÔTS - IMPOTS SUR LES RESULTATS"
+        },
+        {
+            "name": "TOTAL DES PRODUITS (I+VI+VIII)",
+            "total": "TOTAL DES PRODUITS (I+VI+VIII)",
+            "components": [
+                "PRODUITS D'EXPLOITATION",
+                "PRODUITS FINANCIERS",
+                "PRODUITS NON COURANTS"
+            ],
+            "formula": "PRODUITS D'EXPLOITATION + PRODUITS FINANCIERS + PRODUITS NON COURANTS"
+        },
+        {
+            "name": "TOTAL DES CHARGES (II+V+IX+XII)",
+            "total": "TOTAL DES CHARGES (II+V+IX+XII)",
+            "components": [
+                "CHARGES D'EXPLOITATION",
+                "CHARGES FINANCIÈRES",
+                "CHARGES NON COURANTES",
+                "IMPOTS SUR LES RESULTATS"
+            ],
+            "formula": "CHARGES D'EXPLOITATION + CHARGES FINANCIÈRES + CHARGES NON COURANTES + IMPOTS"
+        },
+        {
+            "name": "RESULTAT NET (Total des produits - total des charges)",
+            "total": "RESULTAT NET (Total des produits - total des charges)",
+            "components": [
+                "TOTAL DES PRODUITS (I,VI,VIII)",
+                "TOTAL DES CHARGES (II,V,IX,XII)"
+            ],
+            "formula": "TOTAL DES PRODUITS - TOTAL DES CHARGES"
+        }
+        
+    ]
+}

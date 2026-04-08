@@ -1,0 +1,22 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnement
+.env
+.env.*
+venv/
+
+# VS Code
+.vscode/
+
+# Données
+*.pdf
+data/
+models/
+*.pt
+*.bin
+
+# Logs
+*.log
